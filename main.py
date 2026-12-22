@@ -7,7 +7,7 @@ entry.txt UTF-8, 1 to 900 characters, one line.
 
 import os
 
-ENTRY = "For one 10 ml bottle: base first - 2 drops vanilla, 1 drop cedarwood, 1 drop blackberry fragrance oil in 8 ml perfumer's alcohol. Heart next - 3 drops jasmine, 2 drops rose, 1 drop tuberose, 1 drop violet. Top last - 2 drops pear, 1 drop melon, 1 drop peach, 2 drops mandarin, 1 drop bergamot, 1 drop magnolia. Shake gently, macerate 14 days in a dark cupboard, shaking daily. Patch-test one drop on the inner elbow for 24 hours before wearing; inspired by public notes, not the original formula."
+ENTRY = "For one 10 ml bottle: base first - 2 drops vanilla, 1 drop cedarwood, 1 drop blackberry fragrance oil in 8 ml perfumer's alcohol. Heart next - 3 drops jasmine, 2 drops rose, 1 drop tuberose, 1 drop violet. Top last - 2 drops pear, 1 drop melon, 1 drop peach, 2 drops mandarin, 1 drop bergamot, 1 drop magnolia. Rest it 48 hours, then shake gently and macerate 14 days in a dark cupboard, rolling the bottle daily; the pear fades first, the jasmine takes over by day three, and the cedar-vanilla base is what is left on a cuff at midnight. Patch-test one drop on the inner elbow for 24 hours before wearing; inspired by public notes, not the original formula."
 LIMIT = 900
 
 
